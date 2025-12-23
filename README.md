@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Note App
 
 This template should help get you started developing with Vue 3 in Vite.
@@ -36,3 +37,7 @@ npm run dev
 ```sh
 npm run build
 ```
+=======
+# Note-App
+User can take notes and able to update the existing notes and delete them.
+>>>>>>> 2847749305f13427d185c41fc417ff53536b3f3c
